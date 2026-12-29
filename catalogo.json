@@ -1,0 +1,137 @@
+[
+  {
+    "id": "activos-it",
+    "ruta": "activos-it",
+    "titulo": "Portal de Gestión de Activos IT",
+    "descripcion": "Consultá quién tiene cada equipo, controlá vencimientos y gestioná cambios con permisos y aprobaciones por área.",
+    "plataforma": "Microsoft Power Platform",
+    "tipo": "app",
+    "tecnologias": [
+      "Power Apps",
+      "Power Automate",
+      "SharePoint",
+      "Microsoft Teams",
+      "Outlook",
+      "Approvals"
+    ],
+    "destacadas": [
+      "Power Apps",
+      "Power Automate",
+      "SharePoint"
+    ],
+    "ia": false,
+    "icono": "soluciones/activos-it/b24bcd7ccc54.png",
+    "portada": "soluciones/activos-it/eb627097b22c.png",
+    "demo": "demo-activos-it"
+  },
+  {
+    "id": "procesamiento-cv-ia",
+    "ruta": "procesamiento-cv-ia",
+    "titulo": "Procesamiento inteligente de currículums con IA",
+    "descripcion": "Recibí CV por correo, detectá duplicados y actualizá la planilla de candidatos con IA. Cada envío recibe una respuesta automática.",
+    "plataforma": "n8n",
+    "tipo": "auto",
+    "tecnologias": [
+      "n8n",
+      "Google Gemini",
+      "Gmail",
+      "Google Sheets",
+      "Google Drive",
+      "Railway",
+      "PostgreSQL"
+    ],
+    "destacadas": [
+      "n8n",
+      "Google Gemini",
+      "Google Sheets"
+    ],
+    "ia": true,
+    "icono": "soluciones/procesamiento-cv-ia/c02734b39e1b.svg",
+    "portada": "soluciones/procesamiento-cv-ia/3c908129ed7d.png",
+    "demo": "demo-procesamiento-cv-ia"
+  },
+  {
+    "id": "proyectos",
+    "ruta": "proyectos",
+    "titulo": "Gestión de proyectos y actividades",
+    "descripcion": "Asigná tareas, detectá vencimientos y consultá el avance de cada proyecto con las evidencias que adjunta el equipo.",
+    "plataforma": "Microsoft Power Platform",
+    "tipo": "app",
+    "tecnologias": [
+      "Power Apps",
+      "SharePoint"
+    ],
+    "destacadas": [
+      "Power Apps",
+      "SharePoint"
+    ],
+    "ia": false,
+    "icono": "soluciones/proyectos/b24bcd7ccc54.png",
+    "portada": "soluciones/proyectos/d5ade742c00c.png",
+    "demo": "demo-proyectos"
+  },
+  {
+    "id": "licencias",
+    "ruta": "ed-licencias",
+    "titulo": "Calendario de vacaciones y ausencias",
+    "descripcion": "Pedí días libres, consultá tu saldo y revisá las ausencias del equipo antes de aprobar una solicitud.",
+    "plataforma": "Microsoft Power Platform",
+    "tipo": "app",
+    "tecnologias": [
+      "Power Apps",
+      "Power Automate",
+      "SharePoint"
+    ],
+    "destacadas": [
+      "Power Apps",
+      "Power Automate",
+      "SharePoint"
+    ],
+    "ia": false,
+    "icono": "soluciones/licencias/b24bcd7ccc54.png",
+    "portada": "soluciones/licencias/9edf8503a677.png",
+    "demo": "demo"
+  },
+  {
+    "id": "avisos",
+    "ruta": "avisos",
+    "titulo": "Avisos de vencimientos",
+    "descripcion": "Cada responsable recibe por correo sus tareas vencidas, agrupadas por proyecto.",
+    "plataforma": "Microsoft Power Platform",
+    "tipo": "auto",
+    "tecnologias": [
+      "Power Automate",
+      "Excel",
+      "SharePoint"
+    ],
+    "destacadas": [
+      "Power Automate",
+      "Excel",
+      "SharePoint"
+    ],
+    "ia": false,
+    "icono": "soluciones/avisos/10e05b1cf22d.png",
+    "portada": "soluciones/avisos/portada.png",
+    "demo": ""
+  },
+  {
+    "id": "planta",
+    "ruta": "planta",
+    "titulo": "Gestión de planta",
+    "descripcion": "Registrá la producción de cada turno y consultá cuánto tiempo estuvo detenido cada equipo.",
+    "plataforma": "Microsoft Power Platform",
+    "tipo": "app",
+    "tecnologias": [
+      "Power Apps",
+      "SharePoint"
+    ],
+    "destacadas": [
+      "Power Apps",
+      "SharePoint"
+    ],
+    "ia": false,
+    "icono": "soluciones/planta/b24bcd7ccc54.png",
+    "portada": "soluciones/planta/portada.png",
+    "demo": ""
+  }
+]

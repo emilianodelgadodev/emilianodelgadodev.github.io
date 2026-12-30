@@ -117,21 +117,24 @@
   {
     "id": "planta",
     "ruta": "planta",
-    "titulo": "Gestión de planta",
-    "descripcion": "Registrá la producción de cada turno y consultá cuánto tiempo estuvo detenido cada equipo.",
+    "titulo": "Gestión operativa de planta",
+    "descripcion": "Registrá la producción de cada turno, identificá por qué se detienen las máquinas y consultá cuánto tiempo estuvo parado cada equipo para decidir dónde intervenir primero.",
     "plataforma": "Microsoft Power Platform",
     "tipo": "app",
     "tecnologias": [
       "Power Apps",
-      "SharePoint"
+      "SharePoint",
+      "Power BI",
+      "Power Fx"
     ],
     "destacadas": [
       "Power Apps",
-      "SharePoint"
+      "SharePoint",
+      "Power BI"
     ],
     "ia": false,
     "icono": "soluciones/planta/b24bcd7ccc54.png",
     "portada": "soluciones/planta/portada.png",
-    "demo": ""
+    "demo": "demo-planta"
   }
 ]

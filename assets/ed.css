@@ -307,3 +307,13 @@ body{background:#fafaf9;color:#22262d}
 .detail footer{padding:10px 12px}
 }
 @media(max-width:365px){.cards .copy{padding:14px}.detail footer .consult{line-height:1.2}}
+
+#planta .itShot{display:block;width:100%;padding:0;margin:0;background:white;color:#163a66;text-align:left;font:600 .87rem system-ui}
+#planta .itShot img{border:1px solid #dce3ec;box-shadow:none;max-height:none;aspect-ratio:1440/920;background:#f4f7fb;object-fit:contain}
+#planta .itShot span{display:block;padding:7px 0}
+#planta .itShot:hover span{text-decoration:underline}
+#planta .itShot svg{vertical-align:middle}
+#planta .itGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px;align-items:start}
+#planta ol{padding-left:1.4em}
+#planta .tech{margin-bottom:12px}
+@media(max-width:620px){#planta .itGrid{grid-template-columns:1fr}}
